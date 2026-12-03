@@ -4,12 +4,12 @@ I build finance and treasury systems for crypto companies and small businesses, 
 
 ## Case studies
 
-The code for these is private. Each repo explains the problem, the architecture and the engineering decisions.
+The code for these is private. Each repo explains the problem, the architecture, and the engineering decisions.
 
 | | |
 |---|---|
-| [Gas Autopilot](https://github.com/cove-xyz/gas-autopilot-case-study) | Monitors and refills gas for ~700 wallet balances across ~27 chains. Shadow run, equivalence-gated cutover, fail-closed interlocks. |
-| [Treasury Command Center](https://github.com/cove-xyz/treasury-command-center-case-study) | One daily cash position across bank, cards, exchanges, wallets and the ERP that ties out to the cent, and fails loudly instead of guessing. |
+| [Gas Autopilot](https://github.com/cove-xyz/gas-autopilot-case-study) | Monitors and refills gas for 70+ wallet balances across ~27 chains. Shadow run, equivalence-gated cutover, fail-closed interlocks. |
+| [Treasury Command Center](https://github.com/cove-xyz/treasury-command-center-case-study) | One daily cash position across bank, cards, exchanges, wallets and the ERP that ties out to the cent. |
 | [AI Finance Operations Team](https://github.com/cove-xyz/finance-agent-ops-case-study) | A hosted controller running finance flows with Claude, a tamper-evident audit log, and a lead-and-workers agent design for the close. |
 | [Atomic Payroll](https://github.com/cove-xyz/atomic-payroll-case-study) | One onchain transaction sells just enough ETH to cover a USDC payroll and pays everyone, or nobody. Ships a register and journal entry. |
 | [Ember](https://github.com/cove-xyz/ember-case-study) | Dictate a letter; it arrives on paper. A live product with payments, print-and-mail and replies from people with no account. |
