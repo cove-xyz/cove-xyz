@@ -1,10 +1,10 @@
 # Sean Cover
 
-I build finance and treasury systems for crypto companies, and small, sharp tools for myself. Most of my work runs money: multi-chain wallets, payments, reconciliations and closes, with AI agents doing the routine parts and code doing the arithmetic.
+I build finance and treasury systems for crypto companies and small businesses, and other tools for myself. Most of my work runs money: multi-chain wallets, payments, reconciliations and closes.
 
 ## Case studies
 
-The code for these is private (employer-owned or a live product); each repo explains the problem, the architecture and the engineering decisions.
+The code for these is private. Each repo explains the problem, the architecture and the engineering decisions.
 
 | | |
 |---|---|
